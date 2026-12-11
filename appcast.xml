@@ -3,6 +3,19 @@
     <channel>
         <title>PG Studio</title>
         <item>
+            <title>0.9.113</title>
+            <pubDate>Fri, 11 Dec 2026 12:21:52 +0300</pubDate>
+            <sparkle:version>141</sparkle:version>
+            <sparkle:shortVersionString>0.9.113</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PGStudio-0.9.113.zip" length="15633041" type="application/octet-stream" sparkle:edSignature="gKbPzqdAD+I6lBhxU8erHbxDgVby/tYZ2X96YOlK7o44phP+dbxinkvIhW5xhibJ7G0/cWoezbBbeGamfrldBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PG%20Studio141-140.delta" sparkle:deltaFrom="140" length="1530630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="943248" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OehkJTWHadAlV14uv4C7+eIuuvF0v3yQ+NkA8fRcwwq+3MegvFbWCHvEl+NQu6W7lREatbxxZW2ifaAz9Hl4Bw=="/>
+                <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PG%20Studio141-139.delta" sparkle:deltaFrom="139" length="1745002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="943248" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2eU2iIBy3UIeG0LJB+ZnbgrC6VKM0kUtTZY/ULiPUq0dCFb7nS2Vt3dsBxruMhFWnQZ/V2n86FEUsBCYriZdBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.9.112</title>
             <pubDate>Fri, 11 Dec 2026 11:23:12 +0300</pubDate>
             <sparkle:version>140</sparkle:version>
@@ -10,10 +23,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PGStudio-0.9.112.zip" length="15606395" type="application/octet-stream" sparkle:edSignature="lmTMWc5o1dKpMWBfC3ZblbftWquLC3sOQ4DNCCikeT65iNtOcG4t2g10BdjaMqee5bY+8JAtjrNdsl4RY9NFDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PG%20Studio140-139.delta" sparkle:deltaFrom="139" length="1624122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="943248" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Glvn5xLZ0ivTiRfAJhB4JOoWxIIu+61gXku4F1KFyaD9ZFfmS48ewB0tJFw9QqVqUZD3GRledNALIdrKGOcGAQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PG%20Studio140-138.delta" sparkle:deltaFrom="138" length="1912498" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="943248" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LtLug6HCPj1AOyab4NU+5flXeeRTz1ktAK4J+bfP2+g0OMdiU5GacEiFxaBJgNHaSJezPDXYLvXgklOGvpkUDw=="/>
-            </sparkle:deltas>
         </item>
         <item>
             <title>0.9.111</title>
@@ -23,15 +32,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PGStudio-0.9.111.zip" length="15564710" type="application/octet-stream" sparkle:edSignature="+nhUJNODVkCxnyltDeEZBMzNHBrCCdtbxSvLkZaRZiE9J5Rpj7pSZERyHIFtgbv6w50e3wqwHFoNaKi6Ny0HDA=="/>
-        </item>
-        <item>
-            <title>0.9.110</title>
-            <pubDate>Mon, 07 Dec 2026 09:43:51 +0300</pubDate>
-            <sparkle:version>138</sparkle:version>
-            <sparkle:shortVersionString>0.9.110</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/eyupilter/pg-studio-releases/main/PGStudio-0.9.110.zip" length="15536257" type="application/octet-stream" sparkle:edSignature="8ZPeMT8DU2cGEKREhDm1WINHz9qxonVQOAhjy/XBV2COZ3ueCegLyjHpX5cXgjVn1rrlizwXJxLRiifWAASQCA=="/>
         </item>
     </channel>
 </rss>
