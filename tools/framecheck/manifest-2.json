@@ -1,0 +1,17 @@
+{
+  "protocol": 2,
+  "arch": "arm64",
+  "min_app_version": "0.9.125",
+  "engine": {
+    "version": "2.0.0",
+    "url": "https://github.com/eyupilter/pg-studio-releases/releases/download/framecheck-2.0.0/framecheck-engine-2.0.0-arm64.zip",
+    "sha256": "d2cd6da5e66750c1f642179e3fd00027e8b82a61559fb7d28c92cc503001d6f2",
+    "size": 176343790
+  },
+  "ffmpeg": {
+    "version": "9.0.1",
+    "url": "https://github.com/eyupilter/pg-studio-releases/releases/download/framecheck-2.0.0/framecheck-ffmpeg-9.0.1-arm64.zip",
+    "sha256": "a19e84ba83e0e90c6b34335024d948cab5c2609a4e7b70a075e2007cd57df5a2",
+    "size": 56870006
+  }
+}
